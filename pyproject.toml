@@ -26,12 +26,12 @@ classifiers = [
 dependencies = [
   "numpy>=1.26",
   "fastembed>=0.4",
-  "pyyaml>=6.0",
-  "httpx>=0.27",
+  "pyyaml>=6.0.4",
+  "httpx>=0.29.0",
   "defusedxml>=0.7",
   "starlette>=0.40",
   "jinja2>=3.1",
-  "uvicorn>=0.30",
+  "uvicorn>=0.55.0",
   # uvicorn's WebSocket protocol: the console's terminal (/brb/term/ws/<tid>).
   # Without it uvicorn answers every upgrade with 404.
   "websockets>=13",
@@ -39,7 +39,7 @@ dependencies = [
   "scikit-learn>=1.4",
   "umap-learn>=0.6",
   "scipy>=1.10",
-  "trafilatura>=2.0",
+  "trafilatura>=2.4.0",
   # Registrable domains from the public suffix list (bundled, read offline). Already installed
   # with trafilatura (through courlan).
   "tld>=0.13",
@@ -55,11 +55,11 @@ Issues = "https://github.com/iddv/kranto/issues"
 Source = "https://github.com/iddv/kranto"
 
 [project.optional-dependencies]
-dev = ["pytest>=8.0", "ruff==0.17.5", "time-machine>=2.14", "cryptography>=42",
-       "jsonschema>=4.20", "hypothesis>=6.100", "mypy>=1.13", "pytest-randomly>=5.0.0",
+dev = ["pytest>=8.0", "ruff==0.17.6", "time-machine>=2.14", "cryptography>=42",
+       "jsonschema>=4.20", "hypothesis>=6.170.27", "mypy>=1.13", "pytest-randomly>=5.0.0",
        "pytest-split>=0.11.0", "pytest-xdist>=3.8.0"]
 # Delivery of strikes, heartbeats and alarms to Apprise targets (BSD-2).
-notify = ["apprise>=1.6"]
+notify = ["apprise>=2.3.0"]
 # Connected accounts: tokens encrypted with AES-256-GCM (Apache-2.0 / BSD-3).
 connections = ["cryptography>=42"]
 # kranto mcp (docs/mcp.md): the official MCP SDK, only for the local stdio server
@@ -67,7 +67,7 @@ mcp = ["mcp>=1.8"]
 
 [dependency-groups]
 # The page in a real browser (tests/page/test_browser_*.py): only its CI job installs it
-browser = ["playwright==1.65.2"]
+browser = ["playwright==1.65.3"]
 
 [project.scripts]
 # The one command. An install made before the rename keeps its old command as a link to this
